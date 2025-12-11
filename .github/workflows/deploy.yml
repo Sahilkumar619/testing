@@ -47,7 +47,7 @@ jobs:
       # Option 2: Deploy via SSH (VPS/Dedicated Server)
       - name: Deploy to Server via SSH
         if: ${{ vars.DEPLOY_PLATFORM == 'ssh' }}
-        uses: appleboy/ssh-action@v1.0.0
+        uses: appleboy/ssh-action@v1.2.4
         with:
           host: ${{ secrets.SSH_HOST }}
           username: ${{ secrets.SSH_USERNAME }}
@@ -81,7 +81,7 @@ jobs:
       # Option 5: Deploy to DigitalOcean App Platform
       - name: Deploy to DigitalOcean
         if: ${{ vars.DEPLOY_PLATFORM == 'digitalocean' }}
-        uses: digitalocean/app_action@v1.1.5
+        uses: digitalocean/app_action@v2.0.10
         with:
           app_name: ${{ secrets.DO_APP_NAME }}
           token: ${{ secrets.DO_TOKEN }}
