@@ -81,7 +81,7 @@ jobs:
       # Option 5: Deploy to DigitalOcean App Platform
       - name: Deploy to DigitalOcean
         if: ${{ vars.DEPLOY_PLATFORM == 'digitalocean' }}
-        uses: digitalocean/app_action@v1.1.5
+        uses: digitalocean/app_action@v2.0.10
         with:
           app_name: ${{ secrets.DO_APP_NAME }}
           token: ${{ secrets.DO_TOKEN }}
