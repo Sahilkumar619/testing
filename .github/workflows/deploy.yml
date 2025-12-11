@@ -47,7 +47,7 @@ jobs:
       # Option 2: Deploy via SSH (VPS/Dedicated Server)
       - name: Deploy to Server via SSH
         if: ${{ vars.DEPLOY_PLATFORM == 'ssh' }}
-        uses: appleboy/ssh-action@v1.0.0
+        uses: appleboy/ssh-action@v1.2.4
         with:
           host: ${{ secrets.SSH_HOST }}
           username: ${{ secrets.SSH_USERNAME }}
